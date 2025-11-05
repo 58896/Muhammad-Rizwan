@@ -52,7 +52,7 @@ const Hero = () => {
             className="gap-2 hover:scale-105 transition-transform"
             asChild
           >
-            <a href="https://github.com/muhammadrizwan" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/58896" target="_blank" rel="noopener noreferrer">
               <Github className="w-4 h-4" />
               GitHub
             </a>
@@ -63,7 +63,7 @@ const Hero = () => {
             className="gap-2 hover:scale-105 transition-transform"
             asChild
           >
-            <a href="https://linkedin.com/in/muhammadrizwan" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/muhammad-rizwan-2964b11a1/" target="_blank" rel="noopener noreferrer">
               <Linkedin className="w-4 h-4" />
               LinkedIn
             </a>

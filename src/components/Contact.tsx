@@ -22,7 +22,7 @@ const Contact = () => {
               </div>
               <div className="text-center">
                 <p className="text-sm text-muted-foreground mb-1">Email</p>
-                <p className="font-medium">Contact via form</p>
+                <p className="font-medium">khanr2389@gmail.com</p>
               </div>
             </div>
 
@@ -53,7 +53,7 @@ const Contact = () => {
               className="hover:scale-105 transition-transform gap-2"
               asChild
             >
-              <a href="mailto:rizwan@example.com">
+              <a href="mailto:khanr2389@gmail.com">
                 <Mail className="w-4 h-4" />
                 Email Me
               </a>
