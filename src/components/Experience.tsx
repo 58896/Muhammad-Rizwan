@@ -48,7 +48,11 @@ const Experience = () => {
           {experiences.map((exp, index) => (
             <Card 
               key={index}
-              className="p-6 md:p-8 hover:shadow-[var(--shadow-hover)] transition-all duration-300 bg-[var(--gradient-card)] border-2 hover:border-primary/20"
+              className="p-6 md:p-8 hover:shadow-[var(--shadow-hover)] transition-all duration-300 bg-[var(--gradient-card)] border-2 hover:border-primary/20 animate-fade-in"
+              style={{
+                animationDelay: `${index * 150}ms`,
+                animationFillMode: 'backwards'
+              }}
             >
               <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-6">
                 <div>

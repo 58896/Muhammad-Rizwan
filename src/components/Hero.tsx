@@ -33,17 +33,40 @@ const Hero = () => {
         </div>
 
         <div className="flex flex-wrap justify-center gap-4 pt-4">
-          <Button size="lg" className="gap-2 hover:scale-105 transition-transform">
+          <Button 
+            size="lg" 
+            className="gap-2 hover:scale-105 transition-transform"
+            onClick={() => {
+              const contactSection = document.querySelector('#contact');
+              if (contactSection) {
+                contactSection.scrollIntoView({ behavior: 'smooth' });
+              }
+            }}
+          >
             <Mail className="w-4 h-4" />
             Get in Touch
           </Button>
-          <Button variant="outline" size="lg" className="gap-2 hover:scale-105 transition-transform">
-            <Github className="w-4 h-4" />
-            GitHub
+          <Button 
+            variant="outline" 
+            size="lg" 
+            className="gap-2 hover:scale-105 transition-transform"
+            asChild
+          >
+            <a href="https://github.com/muhammadrizwan" target="_blank" rel="noopener noreferrer">
+              <Github className="w-4 h-4" />
+              GitHub
+            </a>
           </Button>
-          <Button variant="outline" size="lg" className="gap-2 hover:scale-105 transition-transform">
-            <Linkedin className="w-4 h-4" />
-            LinkedIn
+          <Button 
+            variant="outline" 
+            size="lg" 
+            className="gap-2 hover:scale-105 transition-transform"
+            asChild
+          >
+            <a href="https://linkedin.com/in/muhammadrizwan" target="_blank" rel="noopener noreferrer">
+              <Linkedin className="w-4 h-4" />
+              LinkedIn
+            </a>
           </Button>
         </div>
       </div>

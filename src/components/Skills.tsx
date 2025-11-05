@@ -28,15 +28,22 @@ const Skills = () => {
   return (
     <section className="py-20 px-4 bg-muted/30" id="skills">
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-          Technical Skills
+        <h2 className="text-4xl md:text-5xl font-bold text-center mb-6 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+          Skills & Expertise
         </h2>
+        <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
+          Core competencies and technical knowledge across the full development stack
+        </p>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {skillCategories.map((category, index) => (
             <Card 
               key={index}
-              className="p-6 hover:shadow-[var(--shadow-hover)] transition-all duration-300 bg-[var(--gradient-card)] border-2 hover:border-primary/20 hover:scale-105"
+              className="p-6 hover:shadow-[var(--shadow-hover)] transition-all duration-300 bg-[var(--gradient-card)] border-2 hover:border-primary/20 hover:scale-105 animate-fade-in"
+              style={{
+                animationDelay: `${index * 100}ms`,
+                animationFillMode: 'backwards'
+              }}
             >
               <h3 className="text-xl font-bold text-primary mb-4">{category.title}</h3>
               <div className="flex flex-wrap gap-2">

@@ -36,7 +36,11 @@ const Projects = () => {
           {projects.map((project, index) => (
             <Card 
               key={index}
-              className="p-6 hover:shadow-[var(--shadow-hover)] transition-all duration-300 bg-[var(--gradient-card)] border-2 hover:border-primary/20 hover:translate-y-[-8px] flex flex-col"
+              className="p-6 hover:shadow-[var(--shadow-hover)] transition-all duration-300 bg-[var(--gradient-card)] border-2 hover:border-primary/20 hover:translate-y-[-8px] flex flex-col animate-fade-in"
+              style={{
+                animationDelay: `${index * 100}ms`,
+                animationFillMode: 'backwards'
+              }}
             >
               <h3 className="text-2xl font-bold text-foreground mb-3">{project.title}</h3>
               <p className="text-foreground/70 mb-4 flex-grow">{project.description}</p>

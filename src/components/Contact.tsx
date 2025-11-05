@@ -47,9 +47,29 @@ const Contact = () => {
             </div>
           </div>
 
-          <Button size="lg" className="hover:scale-105 transition-transform">
-            Send Message
-          </Button>
+          <div className="flex flex-wrap gap-4 justify-center">
+            <Button 
+              size="lg" 
+              className="hover:scale-105 transition-transform gap-2"
+              asChild
+            >
+              <a href="mailto:rizwan@example.com">
+                <Mail className="w-4 h-4" />
+                Email Me
+              </a>
+            </Button>
+            <Button 
+              variant="outline"
+              size="lg" 
+              className="hover:scale-105 transition-transform gap-2"
+              asChild
+            >
+              <a href="tel:+966565815529">
+                <Phone className="w-4 h-4" />
+                Call Me
+              </a>
+            </Button>
+          </div>
         </Card>
       </div>
     </section>

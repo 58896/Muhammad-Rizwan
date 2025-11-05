@@ -3,10 +3,10 @@ import { Button } from "@/components/ui/button";
 
 const navItems = [
   { label: "Home", href: "#" },
+  { label: "Tech Stack", href: "#tech-stack" },
   { label: "Experience", href: "#experience" },
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
-  { label: "Education", href: "#education" },
   { label: "Contact", href: "#contact" },
 ];
 
